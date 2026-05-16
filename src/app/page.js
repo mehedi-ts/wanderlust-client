@@ -1,9 +1,10 @@
 import Image from "next/image";
+import Banner from "./components/homeCom/Banner";
 
 export default function Home() {
   return (
     <div className="">
-      <h1>this is home page</h1>
+      <Banner></Banner>
     </div>
   );
 }
